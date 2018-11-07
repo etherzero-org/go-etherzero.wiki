@@ -15,7 +15,7 @@ By installing and running `geth`, you can take part in the etherzero frontier li
 Supported Platforms are Linux, Mac Os and Windows.
 
 We support two types of installation: binary or scripted install for users. 
-See [Install instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Ethereum) for binary and scripted installs.
+See [Install instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Etherzero) for binary and scripted installs.
 
 Developers and community enthusiast are advised to read the [Developers' Guide](https://github.com/etherzero/go-etherzero/wiki/Developers%27-Guide), which contains detailed instructions for manual build from source (on any platform) as well as detailed tips on testing, monitoring, contributing, debugging and submitting pull requests on github.
 
@@ -34,7 +34,7 @@ Developers and community enthusiast are advised to read the [Developers' Guide](
 
 ## License
 
-The Ethereum Core Protocol licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl.html). All frontend client software (under [cmd](https://github.com/etherzero/go-etherzero/tree/develop/cmd)) is licensed under the [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
+The Etherzero Core Protocol licensed under the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl.html). All frontend client software (under [cmd](https://github.com/etherzero/go-etherzero/tree/develop/cmd)) is licensed under the [GNU General Public License](https://www.gnu.org/copyleft/gpl.html).
 
 ## Reporting 
 
@@ -44,7 +44,7 @@ Non-sensitive bug reports are welcome on github. Please always state the version
 
 ## Contributors
 
-Ethereum is joint work of ETHDEV and the community.
+Etherzero is joint work of ETHDEV and the community.
 
 Name or blame = list of contributors:
 * [go-etherzero](https://github.com/etherzero/go-etherzero/graphs/contributors)
@@ -56,7 +56,7 @@ Name or blame = list of contributors:
 
 ## Community and support
 
-### Ethereum on social media
+### Etherzero on social media
 
 - Main site: https://www.etherzero.org
 - Forum: https://forum.etherzero.org
@@ -68,7 +68,7 @@ Name or blame = list of contributors:
 - Meetups: http://etherzero.meetup.com
 - Facebook: https://www.facebook.com/etherzeroproject
 - Youtube: http://www.youtube.com/etherzeroproject
-- Google+: http://google.com/+EthereumOrgOfficial
+- Google+: http://google.com/+EtherzeroOrgOfficial
 
 ### IRC 
 

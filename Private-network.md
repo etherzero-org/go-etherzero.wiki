@@ -1,4 +1,4 @@
-An Ethereum network is a private network if the nodes are not connected to the main
+An Etherzero network is a private network if the nodes are not connected to the main
 network nodes. In this context private only means reserved or isolated, rather than
 protected or secure.
 
@@ -85,7 +85,7 @@ need to configure a miner to process transactions and create new blocks for you.
 
 ## Running A Private Miner
 
-Mining on the public Ethereum network is a complex task as it's only feasible using GPUs,
+Mining on the public Etherzero network is a complex task as it's only feasible using GPUs,
 requiring an OpenCL or CUDA enabled ethminer instance. For information on such a setup,
 please consult the EtherMining subreddit and the Genoil miner repository.
 

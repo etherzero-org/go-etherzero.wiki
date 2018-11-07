@@ -10,7 +10,7 @@
 
 ### Background
 
-Before reading further, please skim through the slides of a Devcon2 talk: [Import Geth: Ethereum from Go and beyond](https://etherzero.karalabe.com/talks/2016-devcon.html), which introduces the basic concepts behind using go-etherzero as a library, and also showcases a few code snippets on how you can do various client side tasks, both on classical computing nodes as well as Android devices. A recording of the talk will be linked when available.
+Before reading further, please skim through the slides of a Devcon2 talk: [Import Geth: Etherzero from Go and beyond](https://etherzero.karalabe.com/talks/2016-devcon.html), which introduces the basic concepts behind using go-etherzero as a library, and also showcases a few code snippets on how you can do various client side tasks, both on classical computing nodes as well as Android devices. A recording of the talk will be linked when available.
 
 *Please note, the Android and iOS library bundles linked in the presentation will not be updated (for obvious posterity reasons), so always grab latest bundles from this page (until everything is merged into the proper build infrastructure).*
 
@@ -63,7 +63,7 @@ public class MainActivity extends AppCompatActivity {
             textbox.append("My address: " + info.getListenerAddress() + "\n");
             textbox.append("My protocols: " + info.getProtocols() + "\n\n");
 
-            EthereumClient ec = node.getEthereumClient();
+            EtherzeroClient ec = node.getEtherzeroClient();
             textbox.append("Latest block: " + ec.getBlockByNumber(ctx, -1).getNumber() + ", syncing...\n");
 
             NewHeadHandler handler = new NewHeadHandler() {

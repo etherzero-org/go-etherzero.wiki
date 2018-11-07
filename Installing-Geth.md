@@ -1,4 +1,4 @@
-The Go implementation of Ethereum can be installed using a variety of ways. These include obtaining it as part of Mist; installing it via your favorite package manager; downloading a standalone pre-built bundle; running as a docker container; or building it yourself. This document will detail all of these possibilities to get you quickly joining the Ethereum network using whatever means you prefer.
+The Go implementation of Etherzero can be installed using a variety of ways. These include obtaining it as part of Mist; installing it via your favorite package manager; downloading a standalone pre-built bundle; running as a docker container; or building it yourself. This document will detail all of these possibilities to get you quickly joining the Etherzero network using whatever means you prefer.
 
  * [Install from a package manager](#install-from-a-package-manager)
    * [Install on macOS via Homebrew](#install-on-macos-via-homebrew)
@@ -23,7 +23,7 @@ To enable our launchpad repository please run:
 sudo add-apt-repository -y ppa:etherzero/etherzero
 ```
 
-After that you can install the stable version of Go Ethereum:
+After that you can install the stable version of Go Etherzero:
 
 ```
 sudo apt-get update
@@ -53,7 +53,7 @@ We create the following standalone bundles:
 
 For all archives we provide separate ones containing only Geth, and separate ones containing Geth along with all the developer tools from our repository (`abigen`, `bootnode`, `disasm`, `evm`, `rlpdump`). Please see our [`README`](https://github.com/etherzero/go-etherzero#executables) for more information about these executables.
 
-To download these bundles, please head the [Go Ethereum Downloads](https://geth.etherzero.org/downloads) page.
+To download these bundles, please head the [Go Etherzero Downloads](https://geth.etherzero.org/downloads) page.
 
 ## Run inside docker container
 
@@ -64,12 +64,12 @@ If you prefer containerized processes, you can run go-etherzero as a docker cont
  * `etherzero/client-go:{version}` is the stable version of Geth at a specific version number
  * `etherzero/client-go:release-{version}` is the latest stable version of Geth at a specific version family
 
-We also maintain four different docker images for running the latest stable or develop versions of miscellaneous Ethereum tools.
+We also maintain four different docker images for running the latest stable or develop versions of miscellaneous Etherzero tools.
 
- * `etherzero/client-go:alltools-latest` is the latest develop version of the Ethereum tools
- * `etherzero/client-go:alltools-stable` is the latest stable version of the Ethereum tools
- * `etherzero/client-go:alltools-{version}` is the stable version of the Ethereum tools at a specific version number
- * `etherzero/client-go:alltools-release-{version}` is the latest stable version of the Ethereum tools at a specific version family
+ * `etherzero/client-go:alltools-latest` is the latest develop version of the Etherzero tools
+ * `etherzero/client-go:alltools-stable` is the latest stable version of the Etherzero tools
+ * `etherzero/client-go:alltools-{version}` is the stable version of the Etherzero tools at a specific version number
+ * `etherzero/client-go:alltools-release-{version}` is the latest stable version of the Etherzero tools at a specific version family
 
 The image has the following ports automatically exposed:
 
@@ -78,11 +78,11 @@ The image has the following ports automatically exposed:
  * `30303` TCP and UDP, used by the P2P protocol running the network
  * `30304` UDP, used by the P2P protocol's new peer discovery overlay
 
-*Note, if you are running an Ethereum client inside a docker container, you might want to mount in a data volume as the client's data directory (located at `/root/.etherzero` inside the container) to ensure that downloaded data is preserved between restarts and/or container life-cycles.*
+*Note, if you are running an Etherzero client inside a docker container, you might want to mount in a data volume as the client's data directory (located at `/root/.etherzero` inside the container) to ensure that downloaded data is preserved between restarts and/or container life-cycles.*
 
 ## Build it from source code
 
-Go Ethereum (as its name implies) is written in [Go](https://golang.org), and as such to build from source code you'll need to ensure that you have at least Go 1.7 installed (preferably the latest version, currently at 1.9.2). This guide will not go into details on how to install Go itself, for that please consult the [Go installation instructions](https://golang.org/doc/install) and grab any needed bundles from the [Go download page](https://golang.org/dl/).
+Go Etherzero (as its name implies) is written in [Go](https://golang.org), and as such to build from source code you'll need to ensure that you have at least Go 1.7 installed (preferably the latest version, currently at 1.9.2). This guide will not go into details on how to install Go itself, for that please consult the [Go installation instructions](https://golang.org/doc/install) and grab any needed bundles from the [Go download page](https://golang.org/dl/).
 
 Assuming you have Go installed, you can download our project via:
 
@@ -90,7 +90,7 @@ Assuming you have Go installed, you can download our project via:
 go get -d github.com/etherzero/go-etherzero
 ```
 
-The above command will checkout the default version of Go Ethereum into your local `GOPATH` work space, but it will not build any executables for you. To do that you can either build one specifically:
+The above command will checkout the default version of Go Etherzero into your local `GOPATH` work space, but it will not build any executables for you. To do that you can either build one specifically:
 
 ```
 go install github.com/etherzero/go-etherzero/cmd/geth

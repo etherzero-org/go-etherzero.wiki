@@ -7,9 +7,9 @@
 Everything `geth` persists gets written inside its data directory (except for the PoW Ethash DAG, see note below).
 The default data directory locations are platform specific:
 
-* Mac: `~/Library/Ethereum`
+* Mac: `~/Library/Etherzero`
 * Linux: `~/.etherzero`
-* Windows: `%APPDATA%\Ethereum`
+* Windows: `%APPDATA%\Etherzero`
 
 Accounts are stored in the `keystore` subdirectory. The contents of this directories should be transportable between nodes, platforms, implementations (C++, Go, Python).
 

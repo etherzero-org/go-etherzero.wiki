@@ -31,7 +31,7 @@ COMMANDS:
    monitor           Monitor and visualize node metrics
    removedb          Remove blockchain and state databases
    version           Print version numbers
-   wallet            Manage Ethereum presale wallets
+   wallet            Manage Etherzero presale wallets
    help, h           Shows a list of commands or help for one command
    
 ETHEREUM OPTIONS:

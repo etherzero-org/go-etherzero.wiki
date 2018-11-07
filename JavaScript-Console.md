@@ -1,6 +1,6 @@
-Ethereum implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
+Etherzero implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
-Ethereum's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/etherzero/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/etherzero/go-etherzero/wiki/JavaScript-Console#javascript-console-api).
+Etherzero's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/etherzero/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/etherzero/go-etherzero/wiki/JavaScript-Console#javascript-console-api).
 
 ## Interactive use: the JSRE REPL  Console
 
@@ -59,7 +59,7 @@ The go-etherzero JSRE uses the [Otto JS VM](https://github.com/robertkrimen/otto
 * "use strict" will parse, but does nothing.
 * The regular expression engine (re2/regexp) is not fully compatible with the ECMA5 specification.
 
-Note that the other known limitation of Otto (namely the lack of timers) is taken care of. Ethereum JSRE implements both `setTimeout` and `setInterval`. In addition to this, the console provides `admin.sleep(seconds)` as well as a "blocktime sleep" method `admin.sleepBlocks(number)`. 
+Note that the other known limitation of Otto (namely the lack of timers) is taken care of. Etherzero JSRE implements both `setTimeout` and `setInterval`. In addition to this, the console provides `admin.sleep(seconds)` as well as a "blocktime sleep" method `admin.sleepBlocks(number)`. 
 
 Since `web3.js` uses the [`bignumber.js`](https://github.com/MikeMcl/bignumber.js) library (MIT Expat Licence), it is also autoloded.
 

@@ -1,7 +1,7 @@
 **NOTE: These instructions are for people who want to contribute Go source code changes.
-If you just want to run etherzero, use the normal [Installation Instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Ethereum)**
+If you just want to run etherzero, use the normal [Installation Instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Etherzero)**
 
-This document is the entry point for developers of the Go implementation of Ethereum. Developers here refer to the hands-on: who are interested in build, develop, debug, submit a bug report or pull request or contribute code to go-etherzero.
+This document is the entry point for developers of the Go implementation of Etherzero. Developers here refer to the hands-on: who are interested in build, develop, debug, submit a bug report or pull request or contribute code to go-etherzero.
 
 ## Building and Testing
 
@@ -46,7 +46,7 @@ go-etherzero exectuables can be built individually. To build just geth, use:
 go install -v ./cmd/geth
 ```
 
-Read about cross compilation of go-etherzero [here](https://github.com/etherzero/go-etherzero/wiki/Cross-compiling-Ethereum).
+Read about cross compilation of go-etherzero [here](https://github.com/etherzero/go-etherzero/wiki/Cross-compiling-Etherzero).
 
 ### Git flow
 

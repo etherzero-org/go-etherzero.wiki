@@ -1,8 +1,8 @@
-The modular nature of Go and the Ethereum Go implementation, [eth-go](https://github.com/etherzero/eth-go), make it very easy to build your own Ethereum native applications. 
+The modular nature of Go and the Etherzero Go implementation, [eth-go](https://github.com/etherzero/eth-go), make it very easy to build your own Etherzero native applications. 
 
-This post will cover the minimal steps required to build an native Ethereum application.
+This post will cover the minimal steps required to build an native Etherzero application.
 
-Ethereum comes with a global config found in the [ethutil](https://github.com/etherzero/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
+Etherzero comes with a global config found in the [ethutil](https://github.com/etherzero/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
 
 ```go
 func main() {
@@ -13,7 +13,7 @@ func main() {
 
 ReadConfig takes four arguments. The data folder to use, a log flag, a globalConf instance and an id string to identify your app to other nodes in the network.
 
-Once you've configured the global config you can set up and create your Ethereum node. The Ethereum Object, or Node, will handle all trafic from and to the Ethereum network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/etherzero/eth-go).
+Once you've configured the global config you can set up and create your Etherzero node. The Etherzero Object, or Node, will handle all trafic from and to the Etherzero network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/etherzero/eth-go).
 
 ```go
 func main() {
@@ -32,7 +32,7 @@ func main() {
 }
 ```
 
-New requires two arguments; the capabilities of the node and whether or not to use UPNP for port-forwarding. If you don't want to fallback to client-only features set an Ethereum port and the max amount of peers this node can connect to. 
+New requires two arguments; the capabilities of the node and whether or not to use UPNP for port-forwarding. If you don't want to fallback to client-only features set an Etherzero port and the max amount of peers this node can connect to. 
 
 In order to identify the node to the network you'll be required to create a private key. The easiest way to create a new keypair is by using the `KeyRing` found in the `ethutil` package.
 
@@ -66,7 +66,7 @@ func main() {
 }
 ```
 
-Once the base Ethereum stack has been set up it's time to fire up its engines and connect to the main network.
+Once the base Etherzero stack has been set up it's time to fire up its engines and connect to the main network.
 
 ```go
 package main

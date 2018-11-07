@@ -9,7 +9,7 @@ CPU architecture, or an entirely different operating system; but maintaining a
 development environment for each and switching between the them quickly becomes
 unwieldy.
 
-Here we present a very simple way to cross compile Ethereum to various operating
+Here we present a very simple way to cross compile Etherzero to various operating
 systems and architectures using a minimal set of prerequisites and a completely
 containerized approach, guaranteeing that your development environment remains
 clean even after the complex requirements and mechanisms of a cross compilation.
@@ -65,9 +65,9 @@ compile itself and verifying that all cross compilations succeeded or not.
     -rwxr-xr-x  1 root     root      3130368 Sep 14 16:45 xgo-windows-amd64.exe
 
 
-## Building Ethereum
+## Building Etherzero
 
-Cross compiling Ethereum is analogous to the above example, but an additional
+Cross compiling Etherzero is analogous to the above example, but an additional
 flags is required to satisfy the dependencies:
 
  - `--deps` is used to inject arbitrary C dependency packages and pre-build them

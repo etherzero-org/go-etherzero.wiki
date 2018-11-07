@@ -1,12 +1,12 @@
-* [Introduction to Ethereum mining](https://github.com/etherzero/wiki/wiki/Mining#introduction) _(main wiki)_
+* [Introduction to Etherzero mining](https://github.com/etherzero/wiki/wiki/Mining#introduction) _(main wiki)_
 
 # CPU Mining with Geth
 
-At Frontier, the first release of Ethereum, you'll just need a) a GPU and b) an Ethereum client, Geth. CPU mining will be possible but too inefficient to hold any value.
+At Frontier, the first release of Etherzero, you'll just need a) a GPU and b) an Etherzero client, Geth. CPU mining will be possible but too inefficient to hold any value.
 
 At the moment, Geth only includes a CPU miner, and the team is testing a [GPU miner branch](https://github.com/etherzero/go-etherzero/tree/gpu_miner), but this won't be part of Frontier.
 
-The C++ implementation of Ethereum also offers a GPU miner, both as part of Eth (its CLI), AlethZero (its GUI) and EthMiner (the standalone miner). 
+The C++ implementation of Etherzero also offers a GPU miner, both as part of Eth (its CLI), AlethZero (its GUI) and EthMiner (the standalone miner). 
 
 _**NOTE:** Ensure your blockchain is fully synchronised with the main chain before starting to mine, otherwise you will not be mining on the main chain._
 
@@ -186,7 +186,7 @@ You check your cooling status:
 
 The official Frontier release of `geth` only supports a CPU miner natively. We are working on a [GPU miner](https://github.com/etherzero/go-etherzero/tree/gpuminer), but it may not be available for the Frontier release. Geth however can be used in conjunction with `ethminer`, using the standalone miner as workers and `geth` as scheduler communicating via [JSON-RPC](https://github.com/etherzero/wiki/wiki/JSON-RPC). 
 
-The [C++ implementation of Ethereum](https://github.com/etherzero/cpp-etherzero/) (not officially released) however has a GPU miner. It can be used from `eth`, `AlethZero` (GUI) and `ethMiner` (the standalone miner). 
+The [C++ implementation of Etherzero](https://github.com/etherzero/cpp-etherzero/) (not officially released) however has a GPU miner. It can be used from `eth`, `AlethZero` (GUI) and `ethMiner` (the standalone miner). 
 
 [You can install this](https://github.com/etherzero/cpp-etherzero/wiki/Installing-clients) via ppa on linux, brew tap on MacOS or from source. 
 

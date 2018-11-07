@@ -1,7 +1,7 @@
 This page describes how to set up a local cluster of nodes, advise how to make it private, and how to hook up your nodes on the eth-netstat network monitoring app. 
 A fully controlled etherzero network is useful as a backend for network integration testing (core developers working on issues related to networking/blockchain synching/message propagation, etc or DAPP developers testing multi-block and multi-user scenarios).
 
-We assume you are able to build `geth` following the [build instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Ethereum)
+We assume you are able to build `geth` following the [build instructions](https://github.com/etherzero/go-etherzero/wiki/Building-Etherzero)
 
 ## Setting up multiple nodes
 
@@ -110,7 +110,7 @@ I0216 10:01:40.094089 p2p/discover/udp.go:227] Listening, enode://890b6b5367ef60
 
 ## Monitoring your nodes
 
-[This page](https://github.com/etherzero/wiki/wiki/Network-Status) describes how to use the [The Ethereum (centralised) network status monitor (known sometimes as "eth-netstats")](http://stats.ethdev.com) to monitor your nodes.
+[This page](https://github.com/etherzero/wiki/wiki/Network-Status) describes how to use the [The Etherzero (centralised) network status monitor (known sometimes as "eth-netstats")](http://stats.ethdev.com) to monitor your nodes.
 
 [This page](https://github.com/etherzero/go-etherzero/wiki/Setting-up-monitoring-on-local-cluster) or [this README](https://github.com/ethersphere/eth-utils) 
 describes how you set up your own monitoring service for a (private or public) local cluster.

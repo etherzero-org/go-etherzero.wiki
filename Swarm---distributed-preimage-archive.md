@@ -16,13 +16,13 @@
 - Gav on public wiki: https://github.com/etherzero/cpp-etherzero/wiki/Swarm
 - network (DEVp2p)
   - https://github.com/etherzero/go-etherzero/wiki/Peer-to-Peer
-  - Ethereum node discovery protocol on UDP: https://github.com/etherzero/go-etherzero/wiki/RLPx-----Node-Discovery-Protocol
+  - Etherzero node discovery protocol on UDP: https://github.com/etherzero/go-etherzero/wiki/RLPx-----Node-Discovery-Protocol
   - on kademlia: https://github.com/etherzero/wiki/wiki/Cademlia-Peer-Selection
   - Multi-protocol peer selection https://github.com/etherzero/go-etherzero/wiki/Multi-protocol-peer-selection
 
 ## Talks
 - https://twitter.com/etherzeroproject/status/538030376858693633
-- Dr. Daniel Nagy: Ethereum ÐΞVcon-0: Keeping the Public Record Safe and Accessible - https://www.youtube.com/watch?v=QzYZQ03ON2o&list=PLJqWcTqh_zKEjpSej3ddtDOKPRGl_7MhS&index=7&spfreload=10
+- Dr. Daniel Nagy: Etherzero ÐΞVcon-0: Keeping the Public Record Safe and Accessible - https://www.youtube.com/watch?v=QzYZQ03ON2o&list=PLJqWcTqh_zKEjpSej3ddtDOKPRGl_7MhS&index=7&spfreload=10
 
 ## Forum
 - empty as of 01/2015: https://forum.etherzero.org/categories/swarm

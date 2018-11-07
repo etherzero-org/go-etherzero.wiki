@@ -1,8 +1,8 @@
-[Main Ethereum Wiki](https://github.com/etherzero/wiki/wiki)
+[Main Etherzero Wiki](https://github.com/etherzero/wiki/wiki)
 
 ### Install and build  
 
-[Installing Ethereum](https://github.com/etherzero/go-etherzero/wiki/Building-Ethereum)
+[Installing Etherzero](https://github.com/etherzero/go-etherzero/wiki/Building-Etherzero)
 
 [Developers' Guide](https://github.com/etherzero/go-etherzero/wiki/Developers%27-Guide)
 
@@ -36,6 +36,6 @@
 
 ### Developers
 
-[Mobile Clients](https://github.com/etherzero/go-etherzero/wiki/Mobile-Clients:-Libraries-and-Inproc-Ethereum-Nodes)
+[Mobile Clients](https://github.com/etherzero/go-etherzero/wiki/Mobile-Clients:-Libraries-and-Inproc-Etherzero-Nodes)
 
-[Native DApps](https://github.com/etherzero/go-etherzero/wiki/Native-DApps:-Go-bindings-to-Ethereum-contracts)
+[Native DApps](https://github.com/etherzero/go-etherzero/wiki/Native-DApps:-Go-bindings-to-Etherzero-contracts)
