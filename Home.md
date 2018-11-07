@@ -4,7 +4,7 @@
 This is the Wiki for the official Etherzero golang implementation. For generic Etherzero-related information (whitepaper, yellow paper, protocol and interface specs, APIs, DAPP development guides, etc) see the [Etherzero main wiki](https://github.com/etherzero-org-org/wiki). 
 
 Main entry points:
-* [What is ETZ] (https://etherzero.gitbook.io/doc/)
+* [What is ETZ](https://etherzero.gitbook.io/doc/)
 * [Installation Instructions](https://github.com/etherzero-org-org/go-etherzero/wiki/Building-Etherzero)
 * [Developer/Management API](https://github.com/etherzero-org-org/go-etherzero/wiki/Management-APIs)
 * [Managing Accounts](https://github.com/etherzero-org-org/go-etherzero/wiki/Managing-your-accounts)
