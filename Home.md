@@ -13,7 +13,7 @@ Main entry points:
 * [Private Network](https://github.com/etherzero-org-org/go-etherzero/wiki/Private-network)
 * [Developers' Guide](https://github.com/etherzero-org-org/go-etherzero/wiki/Developers'-Guide)
 * [Whisper v6](https://github.com/etherzero-org-org/go-etherzero/wiki/Whisper)
-* [Etherzero Power Mechanism] (https://etherzero.gitbook.io/doc/power)
-* [EtherZero’s MPOS Mechanism] (https://etherzero.gitbook.io/doc/etherzeros-mpos-mechanism)
+* [Etherzero Power Mechanism](https://etherzero.gitbook.io/doc/power)
+* [EtherZero’s MPOS Mechanism](https://etherzero.gitbook.io/doc/etherzeros-mpos-mechanism)
 
 Sidebar lists all pages.
