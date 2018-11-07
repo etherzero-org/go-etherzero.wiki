@@ -28,7 +28,7 @@
 
 ## APIs
 - DAPP API - js integration (Fabian, Alex)
-- mist dapp storage scheme, url->hash mapping (Fabian, Alex) https://github.com/etherzero/go-etherzero/wiki/URL-Scheme
+- mist dapp storage scheme, url->hash mapping (Fabian, Alex) https://github.com/etherzero-org/go-etherzero/wiki/URL-Scheme
 
 # Discuss alternatives 
 

@@ -20,7 +20,7 @@ The simplest way to install go-etherzero on Ubuntu distributions is via the buil
 To enable our launchpad repository please run:
 
 ```
-sudo add-apt-repository -y ppa:etherzero/etherzero
+sudo add-apt-repository -y ppa:etherzero-org/etherzero
 ```
 
 After that you can install the stable version of Go Etherzero:
@@ -51,7 +51,7 @@ We create the following standalone bundles:
  * 64bit archives (`.tar.gz`) on macOS
  * 32bit and 64bit archives (`.zip`) and installers (`.exe`) on Windows
 
-For all archives we provide separate ones containing only Geth, and separate ones containing Geth along with all the developer tools from our repository (`abigen`, `bootnode`, `disasm`, `evm`, `rlpdump`). Please see our [`README`](https://github.com/etherzero/go-etherzero#executables) for more information about these executables.
+For all archives we provide separate ones containing only Geth, and separate ones containing Geth along with all the developer tools from our repository (`abigen`, `bootnode`, `disasm`, `evm`, `rlpdump`). Please see our [`README`](https://github.com/etherzero-org/go-etherzero#executables) for more information about these executables.
 
 To download these bundles, please head the [Go Etherzero Downloads](https://geth.etherzero.org/downloads) page.
 
@@ -59,17 +59,17 @@ To download these bundles, please head the [Go Etherzero Downloads](https://geth
 
 If you prefer containerized processes, you can run go-etherzero as a docker container too. We currently maintain four different docker images for running the latest stable or develop versions of Geth.
 
- * `etherzero/client-go:latest` is the latest develop version of Geth
- * `etherzero/client-go:stable` is the latest stable version of Geth
- * `etherzero/client-go:{version}` is the stable version of Geth at a specific version number
- * `etherzero/client-go:release-{version}` is the latest stable version of Geth at a specific version family
+ * `etherzero-org/client-go:latest` is the latest develop version of Geth
+ * `etherzero-org/client-go:stable` is the latest stable version of Geth
+ * `etherzero-org/client-go:{version}` is the stable version of Geth at a specific version number
+ * `etherzero-org/client-go:release-{version}` is the latest stable version of Geth at a specific version family
 
 We also maintain four different docker images for running the latest stable or develop versions of miscellaneous Etherzero tools.
 
- * `etherzero/client-go:alltools-latest` is the latest develop version of the Etherzero tools
- * `etherzero/client-go:alltools-stable` is the latest stable version of the Etherzero tools
- * `etherzero/client-go:alltools-{version}` is the stable version of the Etherzero tools at a specific version number
- * `etherzero/client-go:alltools-release-{version}` is the latest stable version of the Etherzero tools at a specific version family
+ * `etherzero-org/client-go:alltools-latest` is the latest develop version of the Etherzero tools
+ * `etherzero-org/client-go:alltools-stable` is the latest stable version of the Etherzero tools
+ * `etherzero-org/client-go:alltools-{version}` is the stable version of the Etherzero tools at a specific version number
+ * `etherzero-org/client-go:alltools-release-{version}` is the latest stable version of the Etherzero tools at a specific version family
 
 The image has the following ports automatically exposed:
 
@@ -87,13 +87,13 @@ Go Etherzero (as its name implies) is written in [Go](https://golang.org), and a
 Assuming you have Go installed, you can download our project via:
 
 ```
-go get -d github.com/etherzero/go-etherzero
+go get -d github.com/etherzero-org/go-etherzero
 ```
 
 The above command will checkout the default version of Go Etherzero into your local `GOPATH` work space, but it will not build any executables for you. To do that you can either build one specifically:
 
 ```
-go install github.com/etherzero/go-etherzero/cmd/geth
+go install github.com/etherzero-org/go-etherzero/cmd/geth
 ```
 
 Or you can also build the entire project and install `geth` along with all developer tools by running `go install ./...` in the repository root inside your `GOPATH` work space.
@@ -103,7 +103,7 @@ Or you can also build the entire project and install `geth` along with all devel
 If you do not want to set up Go work spaces on your machine, only build `geth` and forget about the build process, you can clone our repository directly into a folder of your choosing and invoke `make`, which will configure everything for a temporary build and clean up after itself:
 
 ```
-git clone https://github.com/etherzero/go-etherzero.git
+git clone https://github.com/etherzero-org/go-etherzero.git
 cd go-etherzero
 make geth
 ```

@@ -1,6 +1,6 @@
 Etherzero implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
-Etherzero's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/etherzero/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/etherzero/go-etherzero/wiki/JavaScript-Console#javascript-console-api).
+Etherzero's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/etherzero-org/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/etherzero-org/go-etherzero/wiki/JavaScript-Console#javascript-console-api).
 
 ## Interactive use: the JSRE REPL  Console
 
@@ -12,8 +12,8 @@ The `etherzero CLI` executable `geth` has a JavaScript console (a **Read, Evalua
 The attach node accepts an endpoint in case the geth node is running with a non default ipc endpoint or you would like to connect over the rpc interface.
 
     $ geth attach ipc:/some/custom/path
-    $ geth attach http://191.168.1.1:8545
-    $ geth attach ws://191.168.1.1:8546
+    $ geth attach http://191.168.1.1:9646
+    $ geth attach ws://191.168.1.1:9647
 
 Note that by default the geth node doesn't start the http and weboscket service and not all functionality is provided over these interfaces due to security reasons. These defaults can be overridden when the `--rpcapi` and `--wsapi` arguments when the geth node is started, or with [admin.startRPC](admin_startRPC) and [admin.startWS](admin_startWS).
 
@@ -45,8 +45,8 @@ This prints the current block number of a running geth instance.
 
 Or execute a local script with more complex statements on a remote node over http:
 
-    $ geth --exec 'loadScript("/tmp/checkbalances.js")' attach http://123.123.123.123:8545
-    $ geth --jspath "/tmp" --exec 'loadScript("checkbalances.js")' attach http://123.123.123.123:8545
+    $ geth --exec 'loadScript("/tmp/checkbalances.js")' attach http://123.123.123.123:9646
+    $ geth --jspath "/tmp" --exec 'loadScript("checkbalances.js")' attach http://123.123.123.123:9646
 
 Use the `--jspath <path/to/my/js/root>` to set a libdir for your js scripts. Parameters to `loadScript()` with no absolute path will be understood relative to this directory.
 
@@ -69,6 +69,6 @@ In addition to the full functionality of JS (as per ECMA5), the etherzero JSRE i
 
 # Management APIs
 
-Beside the official [DApp API](https://github.com/etherzero/wiki/wiki/JSON-RPC) interface the go etherzero node has support for additional management API's. These API's are offered using [JSON-RPC](http://www.jsonrpc.org/specification) and follow the same conventions as used in the DApp API. The go etherzero package comes with a console client which has support for all additional API's.
+Beside the official [DApp API](https://github.com/etherzero-org/wiki/wiki/JSON-RPC) interface the go etherzero node has support for additional management API's. These API's are offered using [JSON-RPC](http://www.jsonrpc.org/specification) and follow the same conventions as used in the DApp API. The go etherzero package comes with a console client which has support for all additional API's.
 
-[The management API has its own wiki page](https://github.com/etherzero/go-etherzero/wiki/Management-APIs).
+[The management API has its own wiki page](https://github.com/etherzero-org/go-etherzero/wiki/Management-APIs).

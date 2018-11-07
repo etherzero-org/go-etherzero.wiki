@@ -1,20 +1,5 @@
 # Binaries
 
-## Download stable binaries
-
-All versions of Geth are built and available for download at https://geth.etherzero.org/downloads/.
-
-The download page provides an installer as well as a zip file. The installer puts geth into your
-PATH automatically. The zip file contains the command .exe files and can be used without installing.
-
-1. Download zip file
-1. Extract geth.exe from zip
-1. Open a command prompt
-1. chdir <path to geth.exe>
-1. open geth.exe
-
-# Source
-
 ## Compiling geth with tools from chocolatey
 
 The Chocolatey package manager provides an easy way to get
@@ -51,13 +36,13 @@ C:\Users\xxx> set "Path=%USERPROFILE%\bin;%Path%"
 C:\Users\xxx> setx GOPATH "%GOPATH%"
 C:\Users\xxx> setx Path "%Path%"
 C:\Users\xxx> mkdir src\github.com\etherzero
-C:\Users\xxx> git clone https://github.com/etherzero/go-etherzero src\github.com\etherzero\go-etherzero
-C:\Users\xxx> cd src\github.com\etherzero\go-etherzero
+C:\Users\xxx> git clone https://github.com/etherzero-org/go-etherzero src\github.com\etherzero\go-etherzero
+C:\Users\xxx> cd src\github.com\etherzero-org\go-etherzero
 C:\Users\xxx> go get -u -v golang.org/x/net/context
 ```
 
 Finally, the command to compile geth is:
 
 ```text
-C:\Users\xxx\src\github.com\etherzero\go-etherzero> go install -v ./cmd/...
+C:\Users\xxx\src\github.com\etherzero-org\go-etherzero> go install -v ./cmd/...
 ```

@@ -46,7 +46,7 @@ you have a valid Go development environment set up, `godep` installed and the go
 repository checked out correctly, you can build the generator with:
 
 ```
-$ cd $GOPATH/src/github.com/etherzero/go-etherzero
+$ cd $GOPATH/src/github.com/etherzero-org/go-etherzero
 $ godep go install ./cmd/abigen
 ```
 
@@ -95,8 +95,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/etherzero/go-etherzero/common"
-	"github.com/etherzero/go-etherzero/ethclient"
+	"github.com/etherzero-org/go-etherzero/common"
+	"github.com/etherzero-org/go-etherzero/ethclient"
 )
 
 func main() {
@@ -142,7 +142,7 @@ kept private to DApps, and not shared (by default) between them.
 
 Thus to allow transacting with a contract, your code needs to implement a method that
 given an input transaction, signs it and returns an authorized output transaction. Since
-most users have their keys in the [Web3 Secret Storage](https://github.com/etherzero/wiki/wiki/Web3-Secret-Storage-Definition) format, the `bind` package contains a small utility method 
+most users have their keys in the [Web3 Secret Storage](https://github.com/etherzero-org/wiki/wiki/Web3-Secret-Storage-Definition) format, the `bind` package contains a small utility method 
 (`bind.NewTransactor(keyjson, passphrase)`) that can create an authorized transactor from
 a key file and associated password, without the user needing to implement key signing himself.
 
@@ -157,9 +157,9 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/etherzero/go-etherzero/accounts/abi/bind"
-	"github.com/etherzero/go-etherzero/common"
-	"github.com/etherzero/go-etherzero/ethclient"
+	"github.com/etherzero-org/go-etherzero/accounts/abi/bind"
+	"github.com/etherzero-org/go-etherzero/common"
+	"github.com/etherzero-org/go-etherzero/ethclient"
 )
 
 const key = `paste the contents of your *testnet* key json here`
@@ -279,8 +279,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/etherzero/go-etherzero/accounts/abi/bind"
-	"github.com/etherzero/go-etherzero/ethclient"
+	"github.com/etherzero-org/go-etherzero/accounts/abi/bind"
+	"github.com/etherzero-org/go-etherzero/ethclient"
 )
 
 const key = `paste the contents of your *testnet* key json here`
@@ -388,10 +388,10 @@ import (
 	"log"
 	"math/big"
 
-	"github.com/etherzero/go-etherzero/accounts/abi/bind"
-	"github.com/etherzero/go-etherzero/accounts/abi/bind/backends"
-	"github.com/etherzero/go-etherzero/core"
-	"github.com/etherzero/go-etherzero/crypto"
+	"github.com/etherzero-org/go-etherzero/accounts/abi/bind"
+	"github.com/etherzero-org/go-etherzero/accounts/abi/bind/backends"
+	"github.com/etherzero-org/go-etherzero/core"
+	"github.com/etherzero-org/go-etherzero/crypto"
 )
 
 func main() {

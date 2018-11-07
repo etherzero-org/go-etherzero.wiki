@@ -1,21 +1,21 @@
 ### Native DApps
 
-[Introduction and packages](https://github.com/etherzero/go-etherzero/wiki/Native:-Introduction)
+[Introduction and packages](https://github.com/etherzero-org/go-etherzero/wiki/Native:-Introduction)
 
-[Account management](https://github.com/etherzero/go-etherzero/wiki/Native:-Account-management)
+[Account management](https://github.com/etherzero-org/go-etherzero/wiki/Native:-Account-management)
 
 ### Mobile platforms  
 
-[Introduction and packages](https://github.com/etherzero/go-etherzero/wiki/Mobile:-Introduction)
+[Introduction and packages](https://github.com/etherzero-org/go-etherzero/wiki/Mobile:-Introduction)
 
-[Account management](https://github.com/etherzero/go-etherzero/wiki/Mobile:-Account-management)
+[Account management](https://github.com/etherzero-org/go-etherzero/wiki/Mobile:-Account-management)
 
 ### Transaction tracing
 
-[Introduction and basics](https://github.com/etherzero/go-etherzero/wiki/Tracing:-Introduction)
+[Introduction and basics](https://github.com/etherzero-org/go-etherzero/wiki/Tracing:-Introduction)
 
-[Custom in-node tracers](https://github.com/etherzero/go-etherzero/wiki/Tracing:-Custom-tracers)
+[Custom in-node tracers](https://github.com/etherzero-org/go-etherzero/wiki/Tracing:-Custom-tracers)
 
-[Full blockchain tracing](https://github.com/etherzero/go-etherzero/wiki/Tracing:-Blockchain-tracing)
+[Full blockchain tracing](https://github.com/etherzero-org/go-etherzero/wiki/Tracing:-Blockchain-tracing)
 
-[Dependency exfiltration](https://github.com/etherzero/go-etherzero/wiki/Tracing:-Exfiltration)
+[Dependency exfiltration](https://github.com/etherzero-org/go-etherzero/wiki/Tracing:-Exfiltration)

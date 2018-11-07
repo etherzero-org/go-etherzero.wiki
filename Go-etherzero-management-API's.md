@@ -1,1 +1,1 @@
-Moved: [Management APIs](https://github.com/etherzero/go-etherzero/wiki/Management-APIs)
+Moved: [Management APIs](https://github.com/etherzero-org/go-etherzero/wiki/Management-APIs)

@@ -20,8 +20,8 @@
         * ...
 * Milestones
     * \<current\>
-    * [Next tasks](https://github.com/etherzero/go-etherzero/milestone/81)
-    * [Backlog](https://github.com/etherzero/go-etherzero/milestone/80)
+    * [Next tasks](https://github.com/etherzero-org/go-etherzero/milestone/81)
+    * [Backlog](https://github.com/etherzero-org/go-etherzero/milestone/80)
 * Projects -- We use projects for a larger chunk of work with a specific outcome. A project can overarch multiple releases (its issues may be in multiple milestones), but it has an end.
 * Workflow
     * We have a weekly or bi-weekly triage meeting. This is when we go through the new issues and do one of the following

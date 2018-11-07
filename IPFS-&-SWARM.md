@@ -1,1 +1,1 @@
-see here https://github.com/ethersphere/go-etherzero/wiki/IPFS-&-SWARM 
+see here https://github.com/etherzero-org/go-etherzero/wiki/IPFS-&-SWARM 

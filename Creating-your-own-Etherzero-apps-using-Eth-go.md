@@ -1,8 +1,8 @@
-The modular nature of Go and the Etherzero Go implementation, [eth-go](https://github.com/etherzero/eth-go), make it very easy to build your own Etherzero native applications. 
+The modular nature of Go and the Etherzero Go implementation, [eth-go](https://github.com/etherzero-org/eth-go), make it very easy to build your own Etherzero native applications. 
 
 This post will cover the minimal steps required to build an native Etherzero application.
 
-Etherzero comes with a global config found in the [ethutil](https://github.com/etherzero/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
+Etherzero comes with a global config found in the [ethutil](https://github.com/etherzero-org/eth-go/tree/master/ethutil) package. The global config requires you to set a base path to store it's files (database, settings, etc).
 
 ```go
 func main() {
@@ -13,7 +13,7 @@ func main() {
 
 ReadConfig takes four arguments. The data folder to use, a log flag, a globalConf instance and an id string to identify your app to other nodes in the network.
 
-Once you've configured the global config you can set up and create your Etherzero node. The Etherzero Object, or Node, will handle all trafic from and to the Etherzero network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/etherzero/eth-go).
+Once you've configured the global config you can set up and create your Etherzero node. The Etherzero Object, or Node, will handle all trafic from and to the Etherzero network as well as handle all incoming block and transactions. A new node can be created through the `new` method found in [eth-go](https://github.com/etherzero-org/eth-go).
 
 ```go
 func main() {
@@ -72,8 +72,8 @@ Once the base Etherzero stack has been set up it's time to fire up its engines a
 package main
 
 import (
-		"github.com/etherzero/eth-go"
-		"github.com/etherzero/eth-go/ethutil"
+		"github.com/etherzero-org/eth-go"
+		"github.com/etherzero-org/eth-go/ethutil"
 )
 
 func main() {

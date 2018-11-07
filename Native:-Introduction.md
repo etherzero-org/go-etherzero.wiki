@@ -25,12 +25,12 @@ You can watch a quick overview about these in Peter's (@karalabe) talk titled "I
 
 The `go-etherzero` library is distributed as a collection of standard Go packages straight from our GitHub repository. The packages can be used directly via the official Go toolkit, without needing any third party tools. External dependencies are vendored locally into `vendor`, ensuring both self-containment as well as code stability. If you reuse `go-etherzero` in your own project, please follow these best practices and vendor it yourself too to avoid any accidental API breakages!
 
-The canonical import path for `go-etherzero` is `github.com/etherzero/go-etherzero`, with all packages residing underneath. Although there are [quite a number](https://godoc.org/github.com/etherzero/go-etherzero#pkg-subdirectories) of them, you'll only need to care about a limited subset, each of which will be properly introduced in their relevant section.
+The canonical import path for `go-etherzero` is `github.com/etherzero-org/go-etherzero`, with all packages residing underneath. Although there are [quite a number](https://godoc.org/github.com/etherzero-org/go-etherzero#pkg-subdirectories) of them, you'll only need to care about a limited subset, each of which will be properly introduced in their relevant section.
 
 You can download all our packages via:
 
 ```
-$ go get -d github.com/etherzero/go-etherzero/...
+$ go get -d github.com/etherzero-org/go-etherzero/...
 ```
 
 You may also need Go's original context package. Although this was moved into the official Go SDK in Go 1.7, `go-etherzero` will depend on the original `golang.org/x/net/context` package until we officially drop support for Go 1.5 and Go 1.6.

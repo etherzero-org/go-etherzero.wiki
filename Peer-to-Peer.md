@@ -1,10 +1,10 @@
-The peer to peer package ([go-etherzero/p2p](https://github.com/etherzero/go-etherzero/tree/develop/p2p)) allows you to rapidly and easily add peer to peer networking to any type of application. The p2p package is set up in a modular structure and extending the p2p with your own additional sub protocols is easy and straight forward.
+The peer to peer package ([go-etherzero/p2p](https://github.com/etherzero-org/go-etherzero/tree/develop/p2p)) allows you to rapidly and easily add peer to peer networking to any type of application. The p2p package is set up in a modular structure and extending the p2p with your own additional sub protocols is easy and straight forward.
 
 Starting the p2p service only requires you setup a `p2p.Server{}` with a few settings:
 
 ```go
-import "github.com/etherzero/go-etherzero/crypto"
-import "github.com/etherzero/go-etherzero/p2p"
+import "github.com/etherzero-org/go-etherzero/crypto"
+import "github.com/etherzero-org/go-etherzero/p2p"
 
 nodekey, _ := crypto.GenerateKey()
 srv := p2p.Server{
@@ -92,8 +92,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/etherzero/go-etherzero/crypto"
-	"github.com/etherzero/go-etherzero/p2p"
+	"github.com/etherzero-org/go-etherzero/crypto"
+	"github.com/etherzero-org/go-etherzero/p2p"
 )
 
 const messageId = 0

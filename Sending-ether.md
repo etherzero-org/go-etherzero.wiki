@@ -29,3 +29,4 @@ If the password was incorrect you will instead receive an error:
 ```js
 error: could not unlock sender account
 ```
+* To send ETZ ,we use the builtin token ,which name  power,which is  independent intellectual property rights,you can check query [power] (https://etherzero.gitbook.io/doc/power)

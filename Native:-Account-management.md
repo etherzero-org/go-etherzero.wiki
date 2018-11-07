@@ -17,14 +17,14 @@ The important thing to know when using the encrypted keystore is that the crypto
 
 As such, *standard* is more suitable for native applications, but you should be aware of the trade-offs nonetheless in case you you're targeting more resource constrained environments.
 
-*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/etherzero/go-etherzero/accounts`](https://godoc.org/github.com/etherzero/go-etherzero/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/etherzero/wiki/wiki/Web3-Secret-Storage-Definition) format.*
+*For those interested in the cryptographic and/or implementation details, the key-store uses the `secp256k1` elliptic curve as defined in the [Standards for Efficient Cryptography](http://www.secg.org/sec2-v2.pdf), implemented by the [`libsecp256k`](https://github.com/bitcoin-core/secp256k1) library and wrapped by [`github.com/etherzero-org/go-etherzero/accounts`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts). Accounts are stored on disk in the [Web3 Secret Storage](https://github.com/etherzero-org/wiki/wiki/Web3-Secret-Storage-Definition) format.*
 
 ### Keystores from Go
 
-The encrypted keystore is implemented by the [`accounts.Manager`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager) struct from the [`github.com/etherzero/go-etherzero/accounts`](https://godoc.org/github.com/etherzero/go-etherzero/accounts) package, which also contains the configuration constants for the *standard* or *light* security modes described above. Hence to do client side account management from Go, you'll need to import only the `accounts` package into your code:
+The encrypted keystore is implemented by the [`accounts.Manager`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager) struct from the [`github.com/etherzero-org/go-etherzero/accounts`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts) package, which also contains the configuration constants for the *standard* or *light* security modes described above. Hence to do client side account management from Go, you'll need to import only the `accounts` package into your code:
 
 ```go
-import "github.com/etherzero/go-etherzero/accounts"
+import "github.com/etherzero-org/go-etherzero/accounts"
 ```
 
 Afterwards you can create a new encrypted account manager via:
@@ -35,13 +35,13 @@ am := accounts.NewManager("/path/to/keystore", accounts.StandardScryptN, account
 
 The path to the keystore folder needs to be a location that is writable by the local user but non-readable for other system users (for security reasons obviously), so we'd recommend placing it either inside your user's home directory or even more locked down for backend applications.
 
-The last two arguments of [`accounts.NewManager`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#NewManager) are the crypto parameters defining how resource-intensive the keystore encryption should be. You can choose between [`accounts.StandardScryptN, accounts.StandardScryptP`, `accounts.LightScryptN, accounts.LightScryptP`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#pkg-constants) or specify your own numbers (please make sure you understand the underlying cryptography for this). We recommend using the *standard* version. 
+The last two arguments of [`accounts.NewManager`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#NewManager) are the crypto parameters defining how resource-intensive the keystore encryption should be. You can choose between [`accounts.StandardScryptN, accounts.StandardScryptP`, `accounts.LightScryptN, accounts.LightScryptP`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#pkg-constants) or specify your own numbers (please make sure you understand the underlying cryptography for this). We recommend using the *standard* version. 
 
 ## Account lifecycle
 
 Having created an encrypted keystore for your Etherzero accounts, you can use this account manager for the entire account lifecycle requirements of your native application. This includes the basic functionality of creating new accounts and deleting existing ones; as well as the more advanced functionality of updating access credentials, exporting existing accounts, and importing them on another device.
 
-Although the keystore defines the encryption strength it uses to store your accounts, there is no global master password that can grant access to all of them. Rather each account is maintained individually, and stored on disk in its [encrypted format](https://github.com/etherzero/wiki/wiki/Web3-Secret-Storage-Definition) individually, ensuring a much cleaner and stricter separation of credentials.
+Although the keystore defines the encryption strength it uses to store your accounts, there is no global master password that can grant access to all of them. Rather each account is maintained individually, and stored on disk in its [encrypted format](https://github.com/etherzero-org/wiki/wiki/Web3-Secret-Storage-Definition) individually, ensuring a much cleaner and stricter separation of credentials.
 
 This individuality however means that any operation requiring access to an account will need to provide the necessary authentication credentials for that particular account in the form of a passphrase:
 
@@ -55,7 +55,7 @@ This individuality however means that any operation requiring access to an accou
 
 ### Accounts from Go
 
-An Etherzero account is implemented by the [`accounts.Account`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Account) struct from the [`github.com/etherzero/go-etherzero/accounts`](https://godoc.org/github.com/etherzero/go-etherzero/accounts) package. Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager) called `am` from the previous section, we can easily execute all of the described lifecycle operations with a handful of function calls (error handling omitted).
+An Etherzero account is implemented by the [`accounts.Account`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Account) struct from the [`github.com/etherzero-org/go-etherzero/accounts`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts) package. Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager) called `am` from the previous section, we can easily execute all of the described lifecycle operations with a handful of function calls (error handling omitted).
 
 ```go
 // Create a new account with the specified encryption passphrase.
@@ -76,7 +76,7 @@ am.Delete(newAcc, "Update password");
 impAcc, _ := am.Import(jsonAcc, "Export password", "Import password");
 ```
 
-*Although instances of [`accounts.Account`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Account) can be used to access various information about specific Etherzero accounts, they do not contain any sensitive data (such as passphrases or private keys), rather act solely as identifiers for client code and the keystore.*
+*Although instances of [`accounts.Account`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Account) can be used to access various information about specific Etherzero accounts, they do not contain any sensitive data (such as passphrases or private keys), rather act solely as identifiers for client code and the keystore.*
 
 ## Signing authorization
 
@@ -91,7 +91,7 @@ There are a few different ways one can authorize the account manager to execute 
 
 ### Signing from Go
 
-Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager) called `am` from the previous sections, we can create a new account to sign transactions with via it's already demonstrated [`NewAccount`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager.NewAccount) method; and to avoid going into transaction creation for now, we can hard-code a random [`common.Hash`](https://godoc.org/github.com/etherzero/go-etherzero/common#Hash) to sign instead.
+Assuming we already have an instance of an [`accounts.Manager`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager) called `am` from the previous sections, we can create a new account to sign transactions with via it's already demonstrated [`NewAccount`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager.NewAccount) method; and to avoid going into transaction creation for now, we can hard-code a random [`common.Hash`](https://godoc.org/github.com/etherzero-org/go-etherzero/common#Hash) to sign instead.
 
 ```go
 // Create a new account to sign transactions with
@@ -115,4 +115,4 @@ am.TimedUnlock(signer, "Signer password", time.Second);
 signature, _ = am.Sign(signer.Address, txHash.Bytes());
 ```
 
-You may wonder why [`SignWithPassphrase`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager.SignWithPassphrase) takes an [`accounts.Account`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Account) as the signer, whereas [`Sign`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager.Sign) takes only a [`common.Address`](https://godoc.org/github.com/etherzero/go-etherzero/common#Address). The reason is that an [`accounts.Account`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Account) object may also contain a custom key-path, allowing [`SignWithPassphrase`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager.SignWithPassphrase) to sign using accounts outside of the keystore; however [`Sign`](https://godoc.org/github.com/etherzero/go-etherzero/accounts#Manager.Sign) relies on accounts already unlocked within the keystore, so it cannot specify custom paths.
+You may wonder why [`SignWithPassphrase`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager.SignWithPassphrase) takes an [`accounts.Account`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Account) as the signer, whereas [`Sign`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager.Sign) takes only a [`common.Address`](https://godoc.org/github.com/etherzero-org/go-etherzero/common#Address). The reason is that an [`accounts.Account`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Account) object may also contain a custom key-path, allowing [`SignWithPassphrase`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager.SignWithPassphrase) to sign using accounts outside of the keystore; however [`Sign`](https://godoc.org/github.com/etherzero-org/go-etherzero/accounts#Manager.Sign) relies on accounts already unlocked within the keystore, so it cannot specify custom paths.

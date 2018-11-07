@@ -7,18 +7,18 @@
 - http://www.amazon.co.uk/Swarmwise-Tactical-Manual-Changing-World/dp/1463533152/
 
 ## Docs & specs
-- TODO: https://github.com/etherzero/go-etherzero/wiki/Swarm---TODO
-- Dani & Viktor on public wiki: https://github.com/etherzero/wiki/wiki/Distributed-Preimage-Archive
-- Dani on swarm hash: https://github.com/etherzero/wiki/wiki/Swarm-Hash
+- TODO: https://github.com/etherzero-org/go-etherzero/wiki/Swarm---TODO
+- Dani & Viktor on public wiki: https://github.com/etherzero-org/wiki/wiki/Distributed-Preimage-Archive
+- Dani on swarm hash: https://github.com/etherzero-org/wiki/wiki/Swarm-Hash
 - Dani on incentive system: https://github.com/ethersphere/swarm/blob/master/doc/incentives.md 
-- The swarm smart contract: https://github.com/etherzero/go-etherzero/wiki/Swarm-Contract
-- gav on url-hint https://github.com/etherzero/wiki/wiki/URL-Hint-Protocol
-- Gav on public wiki: https://github.com/etherzero/cpp-etherzero/wiki/Swarm
+- The swarm smart contract: https://github.com/etherzero-org/go-etherzero/wiki/Swarm-Contract
+- gav on url-hint https://github.com/etherzero-org/wiki/wiki/URL-Hint-Protocol
+- Gav on public wiki: https://github.com/etherzero-org/cpp-etherzero/wiki/Swarm
 - network (DEVp2p)
-  - https://github.com/etherzero/go-etherzero/wiki/Peer-to-Peer
-  - Etherzero node discovery protocol on UDP: https://github.com/etherzero/go-etherzero/wiki/RLPx-----Node-Discovery-Protocol
-  - on kademlia: https://github.com/etherzero/wiki/wiki/Cademlia-Peer-Selection
-  - Multi-protocol peer selection https://github.com/etherzero/go-etherzero/wiki/Multi-protocol-peer-selection
+  - https://github.com/etherzero-org/go-etherzero/wiki/Peer-to-Peer
+  - Etherzero node discovery protocol on UDP: https://github.com/etherzero-org/go-etherzero/wiki/RLPx-----Node-Discovery-Protocol
+  - on kademlia: https://github.com/etherzero-org/wiki/wiki/Cademlia-Peer-Selection
+  - Multi-protocol peer selection https://github.com/etherzero-org/go-etherzero/wiki/Multi-protocol-peer-selection
 
 ## Talks
 - https://twitter.com/etherzeroproject/status/538030376858693633
@@ -45,12 +45,12 @@
 - https://forum.etherzero.org/discussion/comment/7593/#Comment_7593
 
 ## Code 
-- bzz PR: https://github.com/etherzero/go-etherzero/pull/255, 
+- bzz PR: https://github.com/etherzero-org/go-etherzero/pull/255, 
 - repo https://github.com/ethersphere/go-etherzero/tree/bzz/
-- etherzero p2p: https://github.com/etherzero/go-etherzero/p2p
-- peer selection, peer pool: https://github.com/etherzero/go-etherzero/pull/253 
+- etherzero p2p: https://github.com/etherzero-org/go-etherzero/p2p
+- peer selection, peer pool: https://github.com/etherzero-org/go-etherzero/pull/253 
 - p2p cademlia branch (discontinued): https://github.com/ethersphere/go-etherzero/tree/kademlia
-- Felix's node discovery code: https://github.com/etherzero/go-etherzero/tree/develop/p2p/discover
+- Felix's node discovery code: https://github.com/etherzero-org/go-etherzero/tree/develop/p2p/discover
 
 # Alternatives
 
