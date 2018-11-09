@@ -5,6 +5,8 @@ This is the Wiki for the official Etherzero golang implementation. For generic E
 
 Main entry points:
 * [What is ETZ](https://etherzero.gitbook.io/doc/)
+* [Etherzero Power Mechanism](https://etherzero.gitbook.io/doc/power)
+* [EtherZero’s MPOS Mechanism](https://etherzero.gitbook.io/doc/etherzeros-mpos-mechanism)
 * [Installation Instructions](https://github.com/etherzero-org/go-etherzero/wiki/Building-Etherzero)
 * [Developer/Management API](https://github.com/etherzero-org/go-etherzero/wiki/Management-APIs)
 * [Managing Accounts](https://github.com/etherzero-org/go-etherzero/wiki/Managing-your-accounts)
@@ -13,7 +15,5 @@ Main entry points:
 * [Private Network](https://github.com/etherzero-org/go-etherzero/wiki/Private-network)
 * [Developers' Guide](https://github.com/etherzero-org/go-etherzero/wiki/Developers'-Guide)
 * [Whisper v6](https://github.com/etherzero-org/go-etherzero/wiki/Whisper)
-* [Etherzero Power Mechanism](https://etherzero.gitbook.io/doc/power)
-* [EtherZero’s MPOS Mechanism](https://etherzero.gitbook.io/doc/etherzeros-mpos-mechanism)
 
 Sidebar lists all pages.
