@@ -1,7 +1,7 @@
 How to install GoETZ in Google Chrome?
 ======================
 
-* 1. Download [GoETZ](http://etz.oss-cn-hongkong.aliyuncs.com/pehghggdpcogjpbghapgfphphfaijmbp_main.crx)Plugin-Wallet
+* 1. Download [GoETZ](http://etz.oss-cn-hongkong.aliyuncs.com/pehghggdpcogjpbghapgfphphfaijmbp_main.crx) Plugin-Wallet
 
 * 2. check if google chrome is latest version 
 
@@ -11,5 +11,5 @@ How to install GoETZ in Google Chrome?
  
 * 5. drag the  GoETZ（.crx）into chrome.
  
-* 6. finished the tutorials
+* 6. finished the [tutorials](./img/tutorials.gif)
 
